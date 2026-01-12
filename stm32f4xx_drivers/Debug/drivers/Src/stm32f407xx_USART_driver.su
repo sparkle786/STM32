@@ -1,0 +1,7 @@
+../drivers/Src/stm32f407xx_USART_driver.c:27:6:USART_SetBaudRate	32	static
+../drivers/Src/stm32f407xx_USART_driver.c:68:6:USART_periControl	16	static
+../drivers/Src/stm32f407xx_USART_driver.c:75:6:USART_Init	24	static
+../drivers/Src/stm32f407xx_USART_driver.c:162:6:USART_SendData	32	static
+../drivers/Src/stm32f407xx_USART_driver.c:210:6:USART_ReceiveData	40	static
+../drivers/Src/stm32f407xx_USART_driver.c:274:9:USART_SendDataIT	32	static
+../drivers/Src/stm32f407xx_USART_driver.c:295:9:USART_ReceiveDataIT	32	static

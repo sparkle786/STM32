@@ -1,0 +1,6 @@
+../Src/Rtc_LcdMain.c:11:6:init_systick_timer	1
+../Src/Rtc_LcdMain.c:33:6:number_to_str	2
+../Src/Rtc_LcdMain.c:46:7:time_to_string	1
+../Src/Rtc_LcdMain.c:58:7:date_to_string	1
+../Src/Rtc_LcdMain.c:71:5:main	4
+../Src/Rtc_LcdMain.c:127:6:SysTick_Handler	3
