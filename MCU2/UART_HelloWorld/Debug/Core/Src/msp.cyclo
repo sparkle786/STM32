@@ -1,0 +1,2 @@
+../Core/Src/msp.cpp:10:6:void HAL_UART_MspInit(UART_HandleTypeDef*)	1
+../Core/Src/msp.cpp:35:6:void HAL_MspInit()	1
